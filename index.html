@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>TODO</h1>
+    </header>
+
+    <section class="input-section">
+      <form id="todo-form" class="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          class="todo-input"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          maxlength="200"
+        >
+        <button type="submit" class="add-btn" aria-label="Add todo">+</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <ul id="todo-list" class="todo-list" aria-label="Todo list"></ul>
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No tasks yet. Add one above!</p>
+      </div>
+    </section>
+
+    <footer id="todo-footer" class="todo-footer" hidden>
+      <span id="item-count" class="item-count"></span>
+      <nav class="filters" aria-label="Filter todos">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </nav>
+      <button id="clear-completed" class="clear-btn">Clear Completed</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
